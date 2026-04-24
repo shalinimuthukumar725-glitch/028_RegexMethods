@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regex_method</title>
+</head>
+<body>
+    <script>
+        
+// replace in egex
+
+let text2=`Lorem ipsum dolor hi sit amet consectetur adipisicing elit. Ad fugit quam possimus earum
+, porro voluptatibus impedit nihil natus, hi odio vitae voluptate cum ab voluptates illo nam quibusdam 
+fuga veritatis laudantium!  Lorem ipsum dolor sit amet consectetur hi adipisicing elit.
+ Ad fugit quam possimus earum, porro voluptatibus impedit nihil natus,  hi odio vitae voluptate cum 
+ ab voluptates illo nam quibusdam Hi fuga veritatis laudantium!`
+let result2=text2.replace(/hi/mgi,"welcome")
+console.log(result2);
+
+// match
+
+let text1=`Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad
+ fugit quam possimus earum, porro hi voluptatibus impedit niHil natus, odio
+  vitae voluptate cum ab voluptates illo nam  hiquibusdam fuga veritatis laudantium!abi`;
+// let result1=text1.match(/hi/mgi)
+console.log(text1.match(/hi/mgi));
+    </script>
+</body>
+</html>
